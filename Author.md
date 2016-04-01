@@ -1,6 +1,3 @@
-Author
-===
-
 * Backend
     * Ting Cheng (showsky)
 
